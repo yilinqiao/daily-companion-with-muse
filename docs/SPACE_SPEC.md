@@ -1,0 +1,28 @@
+# Space spec (modules, all configurable on/off + order)
+
+Data contract: each morning/evening run writes the daily md (human archive)
+and a structured JSON snapshot; the space renders JSON only, never parses md.
+
+- Header: date, greeting, weather tied to today's plans, location
+- What Matters Today: ≤3, tap for evidence/source
+- Today timeline: calendar events, tap for detail, conflicts/prep hints
+- Decision queue: prioritised by deadline/impact, no hard cap;
+  deadline-today items always all visible, rest grouped with a count
+  (approve/change/skip happens in chat; space links back)
+- Needs Attention: Ledger Action / Upcoming, by deadline
+- Waiting radar: everything being waited on (people, deliveries,
+  held decisions), waiting-age flagged, revisit dates shown;
+  follow-up drafts prepared, sent only after approval in chat
+- Quick capture: one entry box that saves text/links to the same
+  capture inbox as chat
+- Daily archive: browse the Daily folder by date, open any day's md,
+  download/export single days or the whole folder
+- Email that matters: needs-decision/reply only, not unread count
+- Daily Digest: user's 1–3 topics, each item says why it matters to them,
+  save/skip feedback tunes it
+- Daily Flavour: exactly one non-weather item
+- Evening check-in card: today's md status and check-in entry
+  (Notion link only if sync is enabled)
+- This Week / Memory lane: weekly recap, carry-forward age, on-this-day
+- Surprise card: when an Extra lands
+- Source status footer: what was checked, what's missing, last refresh

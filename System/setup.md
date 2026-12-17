@@ -40,3 +40,13 @@ after approval; deliver to the Daily Companion chat.
 - [ ] First daily md created from `templates/daily.md` and read back
 - [ ] If Notion sync on: test page created, edited, read back
 - [ ] Source status lists what is connected and what is not
+
+## Changing settings later
+The space gear button edits profile settings. When the user changes
+morning/evening times there or in chat, Muse updates the crons after
+confirming the new times, and reads them back. When the user turns on
+Notion backup later (having skipped it at setup), guide them then:
+connect Notion if needed, choose an existing page/database or create
+one Daily page per day, run a test sync (create, edit, read back),
+and only then enable ongoing sync. Turning it off stops future syncs;
+already-synced pages stay untouched.

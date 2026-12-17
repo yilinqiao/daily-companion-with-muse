@@ -26,3 +26,10 @@ and a structured JSON snapshot; the space renders JSON only, never parses md.
 - This Week / Memory lane: weekly recap, carry-forward age, on-this-day
 - Surprise card: when an Extra lands
 - Source status footer: what was checked, what's missing, last refresh
+- Settings (gear button): profile panel to view/update name, location,
+  timezone, morning/evening times, weekly review day, source toggles
+  (Gmail/Calendar), digest topics, module on/off + order, flavour
+  categories, and the Notion backup toggle (default off). Settings save
+  in the space; changes that affect schedules or connections hand back
+  to the Daily Companion chat for Muse to execute with confirmation —
+  the space never claims a cron changed or Notion connected by itself.

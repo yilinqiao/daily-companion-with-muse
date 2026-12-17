@@ -110,17 +110,6 @@ nav{position:sticky;top:0;z-index:50;background:color-mix(in srgb,var(--bg) 88%,
 .meaning .big{font-family:var(--serif);font-size:clamp(25px,4vw,38px);font-weight:900;line-height:1.55;max-width:860px;margin:0}
 .meaning .big em{font-style:normal;color:var(--teal)}
 
-/* styles */
-.style-grid{display:grid;grid-template-columns:1fr .8fr;gap:52px;align-items:center;margin-top:8px}
-@media(max-width:860px){.style-grid{grid-template-columns:1fr;gap:40px}}
-.style-cards{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin-top:32px}
-.style-card{border:2px solid var(--line);background:var(--card);border-radius:20px;padding:10px;
-  text-align:center;color:var(--ink);transition:border-color .15s}
-.style-card img{border-radius:14px;aspect-ratio:4/3.2;object-fit:cover;width:100%}
-.style-card b{display:block;margin-top:10px;font-size:15.5px}
-.style-card[aria-pressed="true"]{border-color:var(--teal)}
-.style-note{color:var(--muted);font-size:15.5px;margin:22px 0 0}
-
 /* setup */
 .setup{background:var(--bg2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
 .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin:40px 0 26px}
@@ -233,49 +222,6 @@ footer{border-top:1px solid var(--line);padding:26px 0 40px;color:var(--muted);f
   <p class="big">AI 什么都能做，不等于你知道该让它做什么。空白的 chat 是负担，不是自由。Daily Companion 替你把判断先做好，<em>卖的是「不用记事」</em>。</p>
 </div></section>
 
-<section><div class="wrap">
-  <div class="style-grid">
-    <div>
-      <h2>安静的 space，<br>不是 dashboard</h2>
-      <div class="style-cards" id="styleCards">
-        <button class="style-card" type="button" data-style="fresh" aria-pressed="true">
-          <img src="__ASSET_2__" alt="清新可爱风格壁纸：水彩海港花园"><b>清新可爱</b></button>
-        <button class="style-card" type="button" data-style="classic" aria-pressed="false">
-          <img src="__ASSET_3__" alt="古典优雅风格壁纸：黄昏露台"><b>古典优雅</b></button>
-        <button class="style-card" type="button" data-style="cartoon" aria-pressed="false">
-          <img src="__ASSET_4__" alt="卡通风格壁纸：海港小镇"><b>卡通</b></button>
-        <button class="style-card" type="button" data-style="retro" aria-pressed="false">
-          <img src="__ASSET_5__" alt="复古 Windows 风格壁纸：像素海港"><b>复古 Windows</b></button>
-      </div>
-      <p class="style-note">点卡片预览。也可以用你自己的照片作壁纸。</p>
-    </div>
-    <div class="phone" aria-label="Space 外观预览">
-      <div class="phone-screen">
-        <img id="styleWallpaper" src="__ASSET_6__" alt="当前预览的壁纸">
-        <div class="phone-ui">
-          <div class="clock"><b>08:30</b><span id="styleName">清新可爱</span></div>
-          <div class="bubble">今天真正重要的只有一件，其余我都收好了。</div>
-          <div class="icon-cols">
-            <div class="icon-col">
-              <div class="app-icon"><div class="tile"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M3 10h18M8 3v4M16 3v4"/></svg></div><label>日程</label></div>
-              <div class="app-icon"><div class="tile"><svg viewBox="0 0 24 24"><path d="M4 6l2 2 4-4M4 13l2 2 4-4M13 6h7M13 13h7M13 20h7M4 20l2 2 4-4"/></svg><span class="badge">3</span></div><label>待办</label></div>
-            </div>
-            <div class="icon-col">
-              <div class="app-icon"><div class="tile"><svg viewBox="0 0 24 24"><circle cx="9" cy="9" r="4"/><path d="M9 2v2M2 9h2M4 4l1.5 1.5M14 4l-1.5 1.5M7 21h11a4 4 0 0 0 0-8 6 6 0 0 0-11 2 3.5 3.5 0 0 0 0 6z"/></svg></div><label>天气 24°</label></div>
-              <div class="app-icon"><div class="tile"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="5" rx="1.5"/><path d="M5 9v10a1.5 1.5 0 0 0 1.5 1.5h11A1.5 1.5 0 0 0 19 19V9M10 14h4"/></svg></div><label>存档</label></div>
-            </div>
-          </div>
-          <div class="dock">
-            <div><svg viewBox="0 0 24 24"><path d="M12 20h9M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4z"/></svg>随手记</div>
-            <div><svg viewBox="0 0 24 24"><path d="M20 13A8.5 8.5 0 1 1 11 4a7 7 0 0 0 9 9z"/></svg>Evening</div>
-            <div><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3.2"/><path d="M12 2.5v3M12 18.5v3M2.5 12h3M18.5 12h3M5 5l2 2M17 17l2 2M19 5l-2 2M7 17l-2 2"/></svg>设置</div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-</div></section>
-
 <section class="setup" id="setup"><div class="wrap">
   <h2>Setup 三步</h2>
   <div class="steps">
@@ -358,22 +304,6 @@ https://github.com/yilinqiao/daily-companion-with-muse
     "AI 什么都能做，不等于你知道该让它做什么。空白的 chat 是负担，不是自由。Daily Companion 替你把判断先做好，":
       "AI can do anything does not mean you know what to ask it to do. A blank chat is a burden, not freedom. Daily Companion makes the judgements for you, ",
     "卖的是「不用记事」":"so you don't have to remember",
-    "安静的 space，":"A quiet space,",
-    "不是 dashboard":"not a dashboard",
-    "清新可爱风格壁纸：水彩海港花园":"Fresh and cute wallpaper: watercolour harbour garden",
-    "清新可爱":"Fresh & Cute",
-    "古典优雅风格壁纸：黄昏露台":"Classical wallpaper: terrace at dusk",
-    "古典优雅":"Classical",
-    "卡通风格壁纸：海港小镇":"Cartoon wallpaper: harbour town",
-    "卡通":"Cartoon",
-    "复古 Windows 风格壁纸：像素海港":"Retro Windows wallpaper: pixel harbour",
-    "复古 Windows":"Retro Windows",
-    "点卡片预览。也可以用你自己的照片作壁纸。":
-      "Tap a card to preview. Your own photo works as wallpaper too.",
-    "Space 外观预览":"Space appearance preview",
-    "当前预览的壁纸":"Wallpaper being previewed",
-    "今天真正重要的只有一件，其余我都收好了。":
-      "Only one thing really matters today. I've put the rest away.",
     "Setup 三步":"Setup in three steps",
     "在 Muse 里新开一个 side chat。":"Open a new side chat in Muse.",
     "粘贴下面的 setup prompt。":"Paste the setup prompt below.",
@@ -419,7 +349,7 @@ https://github.com/yilinqiao/daily-companion-with-muse
     if(!/^zh/i.test(navigator.language||"")){lang="en";}
   }
 
-  var SKIP_IDS={promptText:1,vTitle:1,introVideo:1,copyBtn:1,styleName:1,styleWallpaper:1};
+  var SKIP_IDS={promptText:1,vTitle:1,introVideo:1,copyBtn:1};
   function norm(s){return s.replace(/\s+/g," ").trim();}
   var textNodes=[];
   (function walk(node){
@@ -499,9 +429,9 @@ https://github.com/yilinqiao/daily-companion-with-muse
   });
 
   var VIDEO_SRC={
-    zh:{src:"intro-zh.mp4",poster:"__ASSET_7__",
+    zh:{src:"intro-zh.mp4",poster:"__ASSET_2__",
       label:"Daily Companion with Muse 介绍视频",title:"少记一点事的一天"},
-    en:{src:"intro-en.mp4",poster:"__ASSET_8__",
+    en:{src:"intro-en.mp4",poster:"__ASSET_3__",
       label:"Daily Companion with Muse intro video",title:"A day of remembering less"}
   };
   var introVideo=document.getElementById("introVideo"),
@@ -518,37 +448,10 @@ https://github.com/yilinqiao/daily-companion-with-muse
     }
   }
 
-  var styleNames={
-    fresh:{zh:"清新可爱",en:"Fresh & Cute"},
-    classic:{zh:"古典优雅",en:"Classical"},
-    cartoon:{zh:"卡通",en:"Cartoon"},
-    retro:{zh:"复古 Windows",en:"Retro Windows"}
-  };
-  var currentStyle="fresh";
-  var wallpaper=document.getElementById("styleWallpaper");
-  var styleName=document.getElementById("styleName");
-  function renderStyle(){
-    wallpaper.src="assets/"+currentStyle+".webp";
-    wallpaper.alt=(lang==="en")
-      ? styleNames[currentStyle].en+" wallpaper"
-      : styleNames[currentStyle].zh+"风格壁纸";
-    styleName.textContent=styleNames[currentStyle][lang];
-  }
-  document.querySelectorAll(".style-card").forEach(function(card){
-    card.addEventListener("click",function(){
-      currentStyle=card.getAttribute("data-style");
-      document.querySelectorAll(".style-card").forEach(function(c){
-        c.setAttribute("aria-pressed",c===card?"true":"false");
-      });
-      renderStyle();
-    });
-  });
-
   function applyLang(){
     applyStatic();
     renderCopy();
     renderVideoText();
-    renderStyle();
   }
   document.querySelectorAll("[data-set-lang]").forEach(function(btn){
     btn.addEventListener("click",function(){
@@ -560,5 +463,5 @@ https://github.com/yilinqiao/daily-companion-with-muse
   applyLang();
 })();
 </script>
-<script src="asset0-0.js"></script><script src="asset0-1.js"></script><script src="asset1-0.js"></script><script src="asset2-0.js"></script><script src="asset2-1.js"></script><script src="asset3-0.js"></script><script src="asset4-0.js"></script><script src="asset5-0.js"></script><script src="asset6-0.js"></script><script src="asset6-1.js"></script><script src="asset7-0.js"></script><script src="asset8-0.js"></script><script>document.querySelectorAll('*').forEach(el=>{for(const a of ['src','href','poster']){const v=el.getAttribute&&el.getAttribute(a);if(v&&v.startsWith('__ASSET_')){el.setAttribute(a,window['__a'+v.slice(8,-2)]);}}const st=el.getAttribute&&el.getAttribute('style');if(st&&st.includes('__ASSET_')){let n=st;for(let i=0;i<20;i++){n=n.split('__ASSET_'+i+'__').join(window['__a'+i]||'');}el.setAttribute('style',n);}});</script><script src="intro-en-0.js"></script><script src="intro-en-1.js"></script><script src="intro-en-2.js"></script><script src="intro-zh-0.js"></script><script src="intro-zh-1.js"></script><script src="intro-zh-2.js"></script><script>function __fixv(){document.querySelectorAll("video").forEach(v=>{const s=v.getAttribute("src")||"";if(s==="intro-en.mp4")v.src=window.__intro_en;if(s==="intro-zh.mp4")v.src=window.__intro_zh;});}__fixv();new MutationObserver(__fixv).observe(document.body,{subtree:true,attributes:true,attributeFilter:["src"]});</script></body>
+<script src="asset0-0.js"></script><script src="asset0-1.js"></script><script src="asset1-0.js"></script><script src="asset2-0.js"></script><script src="asset3-0.js"></script><script>function __fixa(){document.querySelectorAll('*').forEach(el=>{for(const a of ['src','href','poster']){const v=el.getAttribute&&el.getAttribute(a);if(v&&v.startsWith('__ASSET_'))el.setAttribute(a,window['__a'+v.slice(8,-2)]);}const st=el.getAttribute&&el.getAttribute('style');if(st&&st.includes('__ASSET_')){let n=st;for(let i=0;i<20;i++)n=n.split('__ASSET_'+i+'__').join(window['__a'+i]||'');el.setAttribute('style',n);}});}__fixa();new MutationObserver(__fixa).observe(document.body,{subtree:true,attributes:true});</script><script src="intro-en-0.js"></script><script src="intro-en-1.js"></script><script src="intro-en-2.js"></script><script src="intro-zh-0.js"></script><script src="intro-zh-1.js"></script><script src="intro-zh-2.js"></script><script>function __fixv(){document.querySelectorAll("video").forEach(v=>{const s=v.getAttribute("src")||"";if(s==="intro-en.mp4")v.src=window.__intro_en;if(s==="intro-zh.mp4")v.src=window.__intro_zh;});}__fixv();new MutationObserver(__fixv).observe(document.body,{subtree:true,attributes:true,attributeFilter:["src"]});</script></body>
 </html>

@@ -53,3 +53,7 @@ already-synced pages stay untouched.
 During setup, offer the space UI style as one quick choice (fresh &
 cute default, classical elegant, cartoon, retro Windows) and weekly
 wallpaper rotation on/off; both changeable later in gear settings.
+When connecting Calendar/Gmail, list the available calendars and mail
+accounts (a user may have several Google accounts) and let the user
+choose which ones feed the briefing; the same choice lives in gear
+settings later.

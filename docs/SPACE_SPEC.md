@@ -47,3 +47,13 @@ fresh & cute (default, watercolour wallpaper + cream glass icons),
 classical elegant, cartoon, retro Windows. Wallpaper rotates weekly
 by default within the chosen style, with a manual "next wallpaper"
 option. Appearance never changes content, data or schedules.
+
+## Icon consolidation
+One entry per job, no duplicates: Schedule, To-do (badge = total;
+sheet sections Decisions / Needs Attention / Waiting), Digest,
+Weather, Archive, plus dock Capture / Evening / Settings. There is
+no separate Briefing icon (the briefing is read in chat; re-reading
+the original lives in Archive, today first) and no Email icon
+(actionable mail goes to To-do, awaited replies to Waiting, digest
+mail to Digest; the original stays in the day's md). Archive is a
+window onto the workspace Daily folder, not a second copy.

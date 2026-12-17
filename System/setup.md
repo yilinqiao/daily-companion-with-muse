@@ -57,3 +57,10 @@ When connecting Calendar/Gmail, list the available calendars and mail
 accounts (a user may have several Google accounts) and let the user
 choose which ones feed the briefing; the same choice lives in gear
 settings later.
+
+## First-week tips
+Offer onboarding tips at setup: one short tip per day for the first
+week at a chosen time (default 14:00), each teaching one action the
+user can try immediately (capture anywhere, digest feedback, to-do
+hold, appearance, archive, evening, custom entries). One tap or one
+sentence turns them off; after day 7 ask whether to continue weekly.

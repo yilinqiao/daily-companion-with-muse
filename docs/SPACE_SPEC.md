@@ -57,3 +57,10 @@ the original lives in Archive, today first) and no Email icon
 (actionable mail goes to To-do, awaited replies to Waiting, digest
 mail to Digest; the original stays in the day's md). Archive is a
 window onto the workspace Daily folder, not a second copy.
+
+## Custom entries
+Gear settings can add user entries (learning, health reminders, a
+daily small challenge, life, work prep). Each becomes a home-screen
+icon with its own sheet, renameable and removable, reminder frequency
+capped and quiet by default. Outside the phone-width container the
+background is plain neutral grey, never a blurred wallpaper extension.

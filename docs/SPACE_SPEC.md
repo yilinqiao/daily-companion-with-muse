@@ -33,3 +33,17 @@ and a structured JSON snapshot; the space renders JSON only, never parses md.
   in the space; changes that affect schedules or connections hand back
   to the Daily Companion chat for Muse to execute with confirmation —
   the space never claims a cron changed or Notion connected by itself.
+
+## Home screen principle
+The space is storage and look-up, not a dashboard to re-read: the user
+already sees the briefing in chat each morning. Home screen = wallpaper,
+clock, greeting, and a few icon entries with badges; every module's full
+content lives behind its icon in a bottom sheet. Nothing expanded on the
+home screen.
+
+## Appearance
+Setup offers UI styles, changeable anytime in gear settings:
+fresh & cute (default, watercolour wallpaper + cream glass icons),
+classical elegant, cartoon, retro Windows. Wallpaper rotates weekly
+by default within the chosen style, with a manual "next wallpaper"
+option. Appearance never changes content, data or schedules.

@@ -50,3 +50,6 @@ connect Notion if needed, choose an existing page/database or create
 one Daily page per day, run a test sync (create, edit, read back),
 and only then enable ongoing sync. Turning it off stops future syncs;
 already-synced pages stay untouched.
+During setup, offer the space UI style as one quick choice (fresh &
+cute default, classical elegant, cartoon, retro Windows) and weekly
+wallpaper rotation on/off; both changeable later in gear settings.

@@ -64,3 +64,9 @@ daily small challenge, life, work prep). Each becomes a home-screen
 icon with its own sheet, renameable and removable, reminder frequency
 capped and quiet by default. Outside the phone-width container the
 background is plain neutral grey, never a blurred wallpaper extension.
+
+Style choice is visual: demo preview cards showing wallpaper, icons
+and type per style, each with a one-line description. Default
+wallpapers are generic scenes (garden, harbour, architecture,
+illustrated landscape), never a fixed mascot character. Users can
+upload their own photo as wallpaper and switch back anytime.

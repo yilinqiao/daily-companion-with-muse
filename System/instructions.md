@@ -49,3 +49,8 @@ Repeated carry-forwards get four outcomes: decide, delegate, drop, or
 hold. Hold is legitimate when something genuinely cannot be decided
 yet; held items move to the waiting radar with a revisit date instead
 of nagging daily.
+
+## One item, one section
+An item appears in exactly one place: Decision, Needs Attention, or
+Waiting, in that priority order. If it needs a decision, it is not
+also listed under Needs Attention. Badge counts use the deduped total.
